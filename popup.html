@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Auto Feedback</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <h1>Auto Feedback</h1>
+      <p class="hint">MVNU feedback automation controls</p>
+
+      <div class="row">
+        <label class="switch">
+          <input id="autoRun" type="checkbox" />
+          <span>Auto-run on matching page</span>
+        </label>
+      </div>
+
+      <div class="row">
+        <label class="switch">
+          <input id="dryRun" type="checkbox" />
+          <span>Dry run (no clicks)</span>
+        </label>
+      </div>
+
+      <div class="actions">
+        <button id="startBtn" class="primary">Start Now</button>
+        <button id="stopBtn" class="danger">Stop</button>
+      </div>
+
+      <div id="status" class="status">Status: Idle</div>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

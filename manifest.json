@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "red made by bhupesh",
+  "description": "Auto-fill MVNU feedback with highest ratings, navigate, and submit.",
+  "version": "1.0.0",
+  "permissions": ["storage", "activeTab", "scripting", "tabs"],
+  "host_permissions": ["https://portal.vmedulife.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "red made by bhupesh"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://portal.vmedulife.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
